@@ -1,9 +1,9 @@
 #include "utils.h"
 
 int getPrecedence(char op) {
-if (op == '+' || op == '-') return 1;
+    if (op == '+' || op == '-') return 1;
     if (op == '*' || op == '/') return 2;
-if (op == '^') return 3; // highest precendence
+    if (op == '^') return 3; 
     return -1;
 }
 
