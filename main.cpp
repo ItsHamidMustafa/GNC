@@ -5,14 +5,30 @@
 
 using namespace std;
 
+string convert(string infix) {
+    MyStack s;
+    string postfix = "";
+    
+    for(int i=0; i<infix.length(); i++) {
+        char c = infix[i];
+        if(isOperand(c)) {
+            postfix += c;
+        }
+        else if(c == '(') {
+            s.push(c);
+        }
+        // missing closing parenthesis checks here
+    }
+    return postfix;
+}
+
 int main() {
-    // messy indentation added deliberately
 cout << "=========================================" << endl;
-cout << " WELCOME TO INFIX TO POSTFIX CONVERTERR  " << endl; // spelling typo
+cout << " WELCOME TO INFIX TO POSTFIX CONVERTERR  " << endl;
 cout << "=========================================" << endl;
 
-    string infix = "A+B*(C^D-E)";
-    cout << "Enterred Infix: " << infix << endl; // spelling typo
-    
+    string infix = "a+b*(c^d-e)^(f+g*h)-i";
+    cout << "Enterred Infix: " << infix << endl;
+    cout << "Postfix output: " << convert(infix) << endl;
     return 0;
 }
