@@ -17,7 +17,21 @@ string convert(string infix) {
         else if(c == '(') {
             s.push(c);
         }
-        // missing closing parenthesis checks here
+        else if(c == ')') {
+            while(!s.isEmpty() && s.peek() != '(') {
+                postfix += s.pop();
+            }
+            s.pop(); // remove open brace
+        }
+        else {
+            while(!s.isEmpty() && getPrecedence(c) <= getPrecedence(s.peek())) {
+                postfix += s.pop();
+            }
+            s.push(c);
+        }
+    }
+    while(!s.isEmpty()) {
+        postfix += s.pop();
     }
     return postfix;
 }
