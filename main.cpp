@@ -21,7 +21,7 @@ string convert(string infix) {
             while(!s.isEmpty() && s.peek() != '(') {
                 postfix += s.pop();
             }
-            s.pop(); // remove open brace
+            s.pop(); 
         }
         else {
             while(!s.isEmpty() && getPrecedence(c) <= getPrecedence(s.peek())) {
@@ -37,12 +37,12 @@ string convert(string infix) {
 }
 
 int main() {
-cout << "=========================================" << endl;
-cout << " WELCOME TO INFIX TO POSTFIX CONVERTERR  " << endl;
-cout << "=========================================" << endl;
+    cout << "=========================================" << endl;
+    cout << "  WELCOME TO INFIX TO POSTFIX CONVERTER  " << endl; // Fixed typo!
+    cout << "=========================================" << endl;
 
     string infix = "a+b*(c^d-e)^(f+g*h)-i";
-    cout << "Enterred Infix: " << infix << endl;
-    cout << "Postfix output: " << convert(infix) << endl;
+    cout << "Infix Expression: " << infix << endl; // Fixed typo!
+    cout << "Postfix Result  : " << convert(infix) << endl;
     return 0;
 }
