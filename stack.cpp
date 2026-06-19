@@ -2,11 +2,11 @@
 #include <iostream>
 
 MyStack::MyStack() {
-    topIndex = -1; // initializing
+    topIndex = -1;
 }
 
 bool MyStack::push(char x) {
-    if (topIndex >= 99) {
+    if (topIndex >= 499) {
         std::cout << "Stack Overflow status!!\n";
         return false;
     }

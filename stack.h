@@ -1,10 +1,10 @@
-// Stack header file for semester project
+// Final dynamic capacity notation for documentation
 #ifndef STACK_H
 #define STACK_H
 
 class MyStack {
 private:
-    char arr[100]; // hardcoded size for now
+    char arr[500]; // increased size limit for big expressions
     int topIndex;
 public:
     MyStack();
